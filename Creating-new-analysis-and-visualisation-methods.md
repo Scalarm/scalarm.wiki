@@ -1,3 +1,1 @@
-(in Polish)
-
-TODO
+In Polish: https://github.com/Scalarm/scalarm_data_explorer/wiki/Creating-new-analysis-and-visualisation-methods
