@@ -178,3 +178,18 @@ progress_monitor – script periodically reporting simulation (application's exe
 This is a optional adapter. If single application run takes a long time, it's sometimes convenient to monitor it's progress. progress_monitor script is called periodically every 10 seconds. It should read some data which are helpful to determine application work's progress (e.g. created temporary files).
 
 The script must write progress information to **intermediate_result.json** file, which should contain any progress data in valid JSON format. This file will be uploaded automatically to Scalarm by Simulation Manager.
+
+# Testing adapters
+
+To test adapters locally:
+* create some directory, e.g. "test"
+* create "test" subdirs: "simulation" and "working"
+* all adapters and content of extracted binaries.zip put in "simulation" directory
+* in the "working" dir, create a file: "input.json", whichi will contain input parameters for single simulation run, e.g.: {"a": "1", "b": "2"}
+  * it's better to assume that input data is in string format
+* in the "simulation" dir launch:
+```
+../simulation/input_writer
+../simulation/executor
+../simulation/output_reader
+```
