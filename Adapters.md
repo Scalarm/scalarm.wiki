@@ -60,6 +60,7 @@ To enable Scalarm Simulation Manager to execute user's application with input da
 
 Diagram of adapters interaction was presented on Fig. 1.
  
+![Diagram of adapters interaction](https://github.com/Scalarm/scalarm/blob/master/docs/adapters/sim-adapters.png)
 
 Figure 1. Simulation Manager's adapters mechanism of action
 
@@ -83,9 +84,9 @@ File.dirname(__FILE__)
 For convenience, only executor adapter is mandatory for working simulations, so all execution routine with loading input and producing output can be written in executor code.
 Thanks to usage of adapters, user's application (drawn in center of the figure with white background) does not need modifications to work with Scalarm. Only adapters must be written to handle application's specific behavior.
 
-All described adapters and simulation binaries can be found in attachments: **code_base.zip**
+All described adapters and simulation binaries can be found in attachments: [code_base.zip](https://github.com/Scalarm/scalarm/blob/master/docs/adapters/code_base.zip)
 
-Sample working directory for one of simulation of described experiment execution can be found in package: **simulation_932.zip**
+Sample working directory for one of simulation of described experiment execution can be found in package: [simulation_932.zip](https://github.com/Scalarm/scalarm/blob/master/docs/adapters/simulation_932.zip)
 
 ## input.json – the simulation's input parameters vector
 
