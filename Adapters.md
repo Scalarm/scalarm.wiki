@@ -22,7 +22,7 @@ Structure of input-specification JSON file is following:
       * **type** – one of string values: "integer", "float" or "string". Indicates what type is parameter and affects way of parameter vectors generation
       * **min** – integer or float – minimal possible value of parameter
       * **max** – integer or float – maximal possible value of parameter
-      * **allowed_values** - string -  a list (JSON array) of possible string values
+      * **allowed_values** - **optional** array of strings -  a list (JSON array) of possible string values
 
 The simple example of input specification if presented below. It contains one category, one group and two parameters of type float.
 ```json
